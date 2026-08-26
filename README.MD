@@ -1,3 +1,5 @@
+
+
 <div align="center">
 <p>
 <a align="left" href="https://github.com/Yakuho/ReadItEasy" target="_blank">
@@ -97,7 +99,7 @@ solver/config.json 保存模型优化器, 损失函数等相关配置
     - datasets -> class_list: 分类标签清单的路径
     - datasets -> train -> path: 训练集目录
     - datasets -> valid -> path: 验证集目录
-    - datasets -> valid -> epochs: 训练的轮次
+    - datasets -> epochs: 训练的轮次
 
 - config.json选填项
     - model -> restore: 是否继续恢复训练
@@ -162,4 +164,3 @@ Inference finished cost 50.727ms
 ## <div align="center">More details</div>
 
 - [了解模型](https://github.com/Yakuho/ReadItEasy/tree/master/docs/README.MD)
-
